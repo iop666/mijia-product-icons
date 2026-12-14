@@ -1,4 +1,6 @@
 ﻿大类,品牌,产品名称,型号,图片文件名,备注
+环境电器,小米出品,米家空气净化器 5,xiaomi.airp.mp5b,xiaomi.airp.mp5b.png,
+环境电器,小米出品,米家石墨烯暖风机,xiaomi.heater.ma8a,xiaomi.heater.ma8a.png,
 环境电器,AImLbS,AImLbS智能空调伴侣USB版,wiing.acpartner.ym02,wiing.acpartner.ym02.png,
 环境电器,Aiasst,Aiasst水温度传感器A1（WiFi）,aizbot.watermon.wdj1,aizbot.watermon.wdj1.png,
 环境电器,Boneylink,BONEYLINK三合一温控器,sxzn.airrtc.air01,sxzn.airrtc.air01.png,
@@ -20,12 +22,12 @@
 环境电器,喵动力,喵动力壁挂循环扇FA9,flashm.fan.fa9,flashm.fan.fa9.png,
 环境电器,喵动力,喵动力手持桌面二合一风扇608,flashm.fan.608,flashm.fan.608.png,
 环境电器,喵动力,喵动力桌面循环扇S35,flashm.fan.s35,flashm.fan.s35.png,
-环境电器,小米出品,中央空调Pro（适用于米家中央空调）,xiaomi.airc.3rf2r1,xiaomi.airc.3rf2r1.png,
+环境电器,小米出品,中央空调Pro（适用于米家中央空调）,xiaomi.airc.3rf2r1,xiaomi.airc.3rf2r1.png,官网已移除该型号
 环境电器,小米出品,空调 巨省电 立式5匹一级能效,xiaomi.airc.rrsr00,xiaomi.airc.rrsr00.png,
 环境电器,小米出品,米家净化加湿器3 Pro,xiaomi.humidifier.ha2,xiaomi.humidifier.ha2.png,
 环境电器,小米出品,米家无雾加湿器3 1500mL/h,xiaomi.humidifier.p1500,xiaomi.humidifier.p1500.png,
 环境电器,小米出品,米家石墨烯智能电暖器,xiaomi.heater.ma4b,xiaomi.heater.ma4b.png,
-环境电器,小米出品,米家石墨烯暖风机,xiaomi.heater.ma8b,xiaomi.heater.ma8b.png,
+环境电器,小米出品,米家石墨烯暖风机,xiaomi.heater.ma8b,xiaomi.heater.ma8b.png,官网已移除该型号
 环境电器,小米出品,米家石墨烯踢脚线电暖器 2,xiaomi.heater.ma7b,xiaomi.heater.ma7b.png,
 环境电器,小米出品,米家石墨烯踢脚线电暖器 2 加湿版,xiaomi.heater.ma9b,xiaomi.heater.ma9b.png,
 环境电器,小米出品,米家空气净化器 4 Lite,xiaomi.airp.rma4,xiaomi.airp.rma4.png,
@@ -625,8 +627,8 @@
 环境电器,宅鲸,宅鲸净化加湿器A2Pro,zjaupu.humidifier.a2s,zjaupu.humidifier.a2s.png,
 环境电器,宅鲸,宅鲸净化加湿器C1,zjaupu.humidifier.c1,zjaupu.humidifier.c1.png,
 环境电器,小米出品,中央空调 双出风,xiaomi.airc.arf2kk,xiaomi.airc.arf2kk.png,
-环境电器,小米出品,中央空调Pro 双风轮（适用于中央空调 双风轮）,xiaomi.airc.arf2r2,xiaomi.airc.arf2r2.png,
-环境电器,小米出品,人感风 双出风 风管机 大4匹 超一级能效,xiaomi.airc.ar19r1,xiaomi.airc.ar19r1.png,
+环境电器,小米出品,中央空调Pro 双风轮（适用于中央空调 双风轮/Max双风轮）,xiaomi.airc.arf2r2,xiaomi.airc.arf2r2.png,
+环境电器,小米出品,人感风 双出风 风管机 大4匹 超一级能效,xiaomi.airc.ar19r1,xiaomi.airc.ar19r1.png,官网已移除该型号
 环境电器,小米出品,小米互联网空调A（1.5匹|变频|一级能效）,xiaomi.aircondition.mc2,xiaomi.aircondition.mc2.png,
 环境电器,小米出品,小米互联网空调A（1.5匹|变频|超一级能效）,xiaomi.aircondition.mc5,xiaomi.aircondition.mc5.png,
 环境电器,小米出品,小米互联网空调A（大1匹|变频|一级能效）,xiaomi.aircondition.mc1,xiaomi.aircondition.mc1.png,
@@ -668,8 +670,8 @@
 环境电器,小米出品,巨省电 风管机 大3P 新一级能效（适用于智能空气管理面板）,xiaomi.airc.ar06r1,xiaomi.airc.ar06r1.png,
 环境电器,小米出品,巨省电Pro 风管机 4匹 超一级能效,xiaomi.airc.ar14h1,xiaomi.airc.ar14h1.png,
 环境电器,小米出品,巨省电Pro 风管机 大3匹 超一级能效,xiaomi.airc.ar13h1,xiaomi.airc.ar13h1.png,
-环境电器,小米出品,强劲风 风管机 超3匹 超一级能效,xiaomi.airc.ar08r1,xiaomi.airc.ar08r1.png,官网已移除该型号
-环境电器,小米出品,强劲风 风管机 超4匹 超一级能效,xiaomi.airc.ar09r1,xiaomi.airc.ar09r1.png,
+环境电器,小米出品,强劲风 风管机 超3匹 超一级能效,xiaomi.airc.ar08r1,xiaomi.airc.ar08r1.png,
+环境电器,小米出品,强劲风 风管机 超4匹 超一级能效,xiaomi.airc.ar09r1,xiaomi.airc.ar09r1.png,官网已移除该型号
 环境电器,小米出品,新风空调 Pro 1.5匹超一级能效,xiaomi.airc.h13r00,xiaomi.airc.h13r00.png,
 环境电器,小米出品,新风空调Pro 人感双出风 立式3匹 超一级能效1,xiaomi.airc.rrfr00,xiaomi.airc.rrfr00.png,
 环境电器,小米出品,新风空调Pro 人感双出风 立式3匹 超一级能效2,xiaomi.airc.rrhr00,xiaomi.airc.rrhr00.png,
@@ -708,7 +710,7 @@
 环境电器,小米出品,空调 巨省电Pro 立式大3匹 超一级能效,xiaomi.airc.rrlh00,xiaomi.airc.rrlh00.png,
 环境电器,小米出品,空调 强劲风 立式超3匹 超一级能效,xiaomi.airc.rror00,xiaomi.airc.rror00.png,
 环境电器,小米出品,空调 强劲风 至尊版 立式超3匹 超一级能效,xiaomi.airc.rrqr00,xiaomi.airc.rrqr00.png,
-环境电器,小米出品,空调 强劲风 至尊版 超1.5匹 超一级能效,xiaomi.airc.h65h00,xiaomi.airc.h65h00.png,官网已移除该型号
+环境电器,小米出品,空调 强劲风 至尊版 超1.5匹 超一级能效,xiaomi.airc.h65h00,xiaomi.airc.h65h00.png,
 环境电器,小米出品,空调 强劲风 超1.5匹 超一级能效,xiaomi.airc.h64h00,xiaomi.airc.h64h00.png,
 环境电器,小米出品,空调 强劲风Pro  超1.5匹 超一级能效,xiaomi.airc.h66h00,xiaomi.airc.h66h00.png,
 环境电器,小米出品,空调 强劲风Pro 立式超3匹 超一级能效,xiaomi.airc.rrpr00,xiaomi.airc.rrpr00.png,
@@ -744,7 +746,7 @@
 环境电器,小米出品,米家全效空气净化器,zhimi.airp.ua2,zhimi.airp.ua2.png,
 环境电器,小米出品,米家全效空气净化器 Ultra,zhimi.airp.ua1a,zhimi.airp.ua1a.png,
 环境电器,小米出品,米家全效空气净化器 Ultra 增强版2,xiaomi.airp.ua3a,xiaomi.airp.ua3a.png,
-环境电器,小米出品,米家全效空气净化器 Ultra 增强版2,xiaomi.airp.ua3,xiaomi.airp.ua3.png,官网已移除该型号
+环境电器,小米出品,米家全效空气净化器 Ultra 增强版1,xiaomi.airp.ua3,xiaomi.airp.ua3.png,
 环境电器,小米出品,米家净化加湿器 3 Max,xiaomi.humidifier.ha1,xiaomi.humidifier.ha1.png,
 环境电器,小米出品,米家变频净化除湿机 Max,xiaomi.derh.60l,xiaomi.derh.60l.png,
 环境电器,小米出品,米家宠物空气净化器,xiaomi.airp.pa1,xiaomi.airp.pa1.png,
@@ -1099,13 +1101,13 @@
 环境电器,CNHDM,CNHDM温控器168S (MESH),cnhdm.airrtc.hdmwk,cnhdm.airrtc.hdmwk.png,
 环境电器,中弘,中弘VRF中央空调控制器SE PRO MESH2.0,qdhkl.airc.b19sep,qdhkl.airc.b19sep.png,
 环境电器,中弘,中弘智能三合一旋钮温控器水机版,qdhkl.airrtc.t19f,qdhkl.airrtc.t19f.png,
-环境电器,小米出品,强劲风 风管机 超3匹 超一级能效,xiaomi.airc.2r08r1,xiaomi.airc.2r08r1.png,
+环境电器,小米出品,强劲风 风管机 超3匹 超一级能效,xiaomi.airc.2r08r1,xiaomi.airc.2r08r1.png,官网已移除该型号
 环境电器,小米出品,小米智能空气管理面板Lite 演示,xiaomi.airc.3ysjkk,xiaomi.airc.3ysjkk.png,
 环境电器,小米出品,空调Pro 人感上出风 1.5匹 超一级能效,xiaomi.airc.h46ysj,xiaomi.airc.h46ysj.png,
-环境电器,小米出品,空调 强劲风 至尊版 超1.5匹 超一级能效,xiaomi.airc.h65ysj,xiaomi.airc.h65ysj.png,
-环境电器,小米出品,米家空气净化器 5,xiaomi.airp.mp5,xiaomi.airp.mp5.png,
+环境电器,小米出品,空调 强劲风 至尊版 超1.5匹 超一级能效,xiaomi.airc.h65ysj,xiaomi.airc.h65ysj.png,官网已移除该型号
+环境电器,小米出品,米家空气净化器 5,xiaomi.airp.mp5,xiaomi.airp.mp5.png,官网已移除该型号
 环境电器,小米出品,米家空气净化器 6C,xiaomi.airp.rma6,xiaomi.airp.rma6.png,
-环境电器,小米出品,米家全效空气净化器 Ultra 增强版1,xiaomi.airp.ua3b,xiaomi.airp.ua3b.png,
+环境电器,小米出品,米家全效空气净化器 Ultra 增强版1,xiaomi.airp.ua3b,xiaomi.airp.ua3b.png,官网已移除该型号
 环境电器,小米出品,米家石墨烯暖风机 Pro,xiaomi.heater.ma10,xiaomi.heater.ma10.png,
 环境电器,KFI,KFI 智能Ai冷风扇,xnydz.fan.v1,xnydz.fan.v1.png,
 环境电器,VINO,VINO 智能除湿机 16L,aden.derh.tou16,aden.derh.tou16.png,
@@ -1157,3 +1159,8 @@
 环境电器,mitch,mitch三合一智能温控器Mesh2.0,googo.airrtc.air01,googo.airrtc.air01.png,
 环境电器,中普斯特,中普斯特对流取暖器,lsg.heater.zpst26,lsg.heater.zpst26.png,
 环境电器,A5G,A5G温控器S1(MESH),yateer.airrtc.s1wk,yateer.airrtc.s1wk.png,
+环境电器,苏米科技,苏米VRF空调室内机Ultra,xhuan.airc.p19seu,xhuan.airc.p19seu.png,
+环境电器,小米出品,强劲风 风管机 超4匹 超一级能效,xiaomi.airc.2r09r1,xiaomi.airc.2r09r1.png,
+环境电器,小米出品,人感风 双出风 风管机 大4匹 超一级能效,xiaomi.airc.2r19r1,xiaomi.airc.2r19r1.png,
+环境电器,小米出品,中央空调Pro（适用于米家中央空调）,xiaomi.airc.3rf1r1,xiaomi.airc.3rf1r1.png,
+环境电器,A5G,A5G温控器CM1（WiFi）,yateer.airrtc.cm1,yateer.airrtc.cm1.png,
